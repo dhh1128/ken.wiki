@@ -1,0 +1,1 @@
+This wiki is used to formally define terminology, using ["terms wikis" conventions](https://wiki.trustoverip.org/display/HOME/Terms+Wikis) developed by the Concepts and Terminology Working Group of the Trust Over IP Foundation.
