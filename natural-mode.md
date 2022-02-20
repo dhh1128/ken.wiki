@@ -1,2 +1,2 @@
 ## Definition
-The mode of [IML transformation](iml-transformation) that's implied by the content of the document. Documents that contain a `standalone prefix` or `standalone suffix` property, or that contain any HTML content that would be sanitized in [embeddable mode](embeddable-mode), are naturally standalone. Documents that contain no content requiring sanitization are naturally embeddable.
+The mode of [transformation](transformation) that's implied by the content of the document. Documents that contain a `standalone prefix` or `standalone suffix` property, or that contain any HTML content that would be sanitized in [embeddable mode](embeddable-mode), are naturally standalone. Documents that contain no content requiring sanitization are naturally embeddable.
