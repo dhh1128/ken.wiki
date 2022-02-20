@@ -1,0 +1,2 @@
+## Definition
+A variant of [IML transformation](iml-transformation) that intends to produce rich, self-contained documents. Such output is not [sanitized](https://en.wikipedia.org/wiki/HTML_sanitization), and is therefore unsafe to display as a child of any other HTML container. Contrast [embedded mode](embedded-mode). See also [natural mode](natural-mode).
